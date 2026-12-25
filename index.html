@@ -58,7 +58,7 @@ function fade(to,ms,done){
 function source(){
  let t=target??(v.currentTime||({ai:11.5,stocks:55.5,crypto:105,end:182,gravity:162.5}[location.hash.slice(1)]||0))
  cancelAnimationFrame(ramp);epoch++;target=null
- v.src=q.matches?'tall-hd.mp4':'wide.mp4'
+ v.src=q.matches?'tall-hd.mp4':'wide-hd.mp4'
  if(t)v.currentTime=t
  if(!waiting&&!manual)seek(t)
  resize()
